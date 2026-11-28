@@ -1,0 +1,22 @@
+{
+  "mcpServers": {
+    "workspace": {
+      "url": "${SIYUAN_MCP_URL}",
+      "headers": {
+        "Authorization": "Token ${SIYUAN_API_TOKEN}"
+      },
+      "variables": [
+        {
+          "name": "SIYUAN_MCP_URL",
+          "title": "SiYuan MCP URL",
+          "description": "The MCP URL of your local SiYuan workspace, usually http://127.0.0.1:6806/mcp."
+        },
+        {
+          "name": "SIYUAN_API_TOKEN",
+          "title": "SiYuan API token",
+          "description": "Your workspace's administrator API token from SiYuan's Authentication settings."
+        }
+      ]
+    }
+  }
+}

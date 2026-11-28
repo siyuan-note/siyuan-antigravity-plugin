@@ -1,0 +1,21 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "siyuan",
+  "displayName": "SiYuan",
+  "version": "1.0.0",
+  "description": "Search, read, and edit notes in a local SiYuan workspace. Find relevant documents, summarize your notes, and save new content from Antigravity.",
+  "logo": "assets/siyuan.png",
+  "suggestedPrompts": [
+    "List the notebooks in my SiYuan workspace.",
+    "Find my SiYuan notes about project planning and summarize the most relevant ones.",
+    "Draft a meeting agenda and ask me where to save it in SiYuan."
+  ],
+  "author": {
+    "name": "Yunnan Liandi Technology Co., Ltd.",
+    "url": "https://b3log.org/siyuan/en/"
+  },
+  "homepage": "https://b3log.org/siyuan/en/",
+  "repository": "https://github.com/siyuan-note/siyuan-antigravity-plugin",
+  "license": "AGPL-3.0-or-later",
+  "keywords": ["siyuan", "notes", "knowledge-management", "mcp"]
+}
